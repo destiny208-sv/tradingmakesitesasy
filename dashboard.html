@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Broker Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d1b2a;
+      color: #fff;
+    }
+    header {
+      background: #1e2a3a;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      color: #00d4ff;
+      margin: 0;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #00d4ff;
+    }
+    .container {
+      padding: 30px;
+    }
+    .balance-box {
+      background: #1e2a3a;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .balance-box h2 {
+      margin: 0;
+      font-size: 20px;
+      color: #bbb;
+    }
+    .balance-box p {
+      font-size: 36px;
+      margin: 10px 0 0;
+      font-weight: bold;
+      color: #00ff99;
+    }
+    .section {
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #1e2a3a;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    table th, table td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #2b3a50;
+    }
+    table th {
+      background: #2b3a50;
+      color: #00d4ff;
+    }
+    table tr:hover {
+      background: #2a394f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SmartBroker</h1>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Trading</a>
+      <a href="#">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="balance-box">
+      <h2>Account Balance</h2>
+      <p>$240,000</p>
+    </div>
+
+    <div class="section">
+      <h2>Open Positions</h2>
+      <table>
+        <tr>
+          <th>Asset</th>
+          <th>Type</th>
+          <th>Lots</th>
+          <th>Profit/Loss</th>
+        </tr>
+        <tr>
+          <td>EUR/USD</td>
+          <td>Buy</td>
+          <td>2.5</td>
+          <td style="color:#00ff99;">+$1,200</td>
+        </tr>
+        <tr>
+          <td>BTC/USD</td>
+          <td>Sell</td>
+          <td>1.0</td>
+          <td style="color:#ff4444;">- $450</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Recent Trades</h2>
+      <table>
+        <tr>
+          <th>Date</th>
+          <th>Asset</th>
+          <th>Type</th>
+          <th>Result</th>
+        </tr>
+        <tr>
+          <td>20 Aug 2025</td>
+          <td>Gold</td>
+          <td>Buy</td>
+          <td style="color:#00ff99;">+$900</td>
+        </tr>
+        <tr>
+          <td>18 Aug 2025</td>
+          <td>USD/JPY</td>
+          <td>Sell</td>
+          <td style="color:#ff4444;">-$300</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
